@@ -43,7 +43,28 @@ Canal Fulton OH 44614
 Google voice number: 330-333-8422
 
 ## Square Appointments
-TODO: get the booking links
+- Appointment URL: https://app.squareup.com/appointments/book/g8isxlenbkucdq/LJHTR016MEXRK/start
+## Full button
+``` html
+<!-- Start Square Appointments Embed code -->
+<a target="_top" style="
+background-color: #e7a19b;
+border: none;
+color: white;
+height: 40px;
+text-transform: uppercase;
+font-family: 'Square Market', sans-serif;
+letter-spacing: 1px;
+line-height: 38px;
+padding: 0 28px;
+border-radius: 8px;
+font-weight: 500;
+font-size: 14px;
+cursor: pointer;
+display: inline-block;
+" href="https://app.squareup.com/appointments/book/g8isxlenbkucdq/LJHTR016MEXRK/start" rel="nofollow">Book now</a>
+<!-- End Square Appointments Embed code -->
+```
 
 ## Social media
 - Instagram: @glow.by.gina.studio — https://www.instagram.com/glow.by.gina.studio

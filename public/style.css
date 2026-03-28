@@ -475,22 +475,6 @@ p + p { margin-top: 0.85em; }
   position: relative;
 }
 
-.about-photo-placeholder {
-  aspect-ratio: 3/4;
-  border-radius: var(--radius-lg);
-  background: linear-gradient(145deg, var(--peach-fuzz), var(--desert-sand));
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  color: var(--white);
-  font-size: 1.2rem;
-  font-family: var(--font-serif);
-  font-weight: 300;
-  letter-spacing: 0.08em;
-  line-height: 1.8;
-}
-
 .about-image-wrap img {
   border-radius: var(--radius-lg);
   width: 100%;
@@ -743,7 +727,7 @@ p + p { margin-top: 0.85em; }
 }
 
 .contact-map {
-  min-height: 380px;
+  height: 380px;
   border-radius: var(--radius-lg);
   overflow: hidden;
   box-shadow: var(--shadow-soft);
@@ -814,9 +798,7 @@ p + p { margin-top: 0.85em; }
     grid-template-columns: 1fr;
   }
 
-  .about-photo-placeholder { aspect-ratio: 4/3; max-height: 340px; }
-
-  .products-inner { direction: ltr; }
+.products-inner { direction: ltr; }
 
   .contact-map { order: -1; }
   .contact-inner { direction: ltr; }
