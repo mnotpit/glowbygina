@@ -199,15 +199,18 @@ p + p { margin-top: 0.85em; }
 }
 
 .logo {
-  font-family: var(--font-serif);
-  font-size: 1.55rem;
-  font-weight: 400;
-  letter-spacing: 0.02em;
+  display: flex;
+  align-items: center;
   flex-shrink: 0;
+  padding-block: 6px;
+  margin-right: 50px;
 }
-.logo-glow { color: var(--powder-blush); }
-.logo-by   { color: var(--text-mid); font-size: 1.15rem; }
-.logo-gina { color: var(--dusty-mauve); }
+
+.logo-img {
+  height: calc(var(--nav-height) - 16px);
+  width: auto;
+  display: block;
+}
 
 .nav-links {
   display: flex;
@@ -750,13 +753,11 @@ p + p { margin-top: 0.85em; }
   text-align: center;
 }
 
-.footer-logo {
-  font-family: var(--font-serif);
-  font-size: 1.8rem;
+.footer-logo-img {
+  height: 58px;
+  width: auto;
+  display: block;
 }
-.footer-logo .logo-glow  { color: var(--peach-fuzz); }
-.footer-logo .logo-by    { color: rgba(255,255,255,0.5); font-size: 1.35rem; }
-.footer-logo .logo-gina  { color: var(--powder-blush); }
 
 .footer-tagline {
   font-size: 0.88rem;
